@@ -1,9 +1,9 @@
 {
-  "version": "1.3.0",
-  "versionCode": 4,
-  "apkUrl": "https://github.com/salahsohib6-hub/PROGAMING-app/releases/download/v1.3.0/PROGAMING.apk",
+  "version": "1.3.1",
+  "versionCode": 5,
+  "apkUrl": "https://github.com/salahsohib6-hub/PROGAMING-app/releases/download/v1.3.1/PROGAMING.apk",
   "pageUrl": "https://salahsohib6-hub.github.io/PROGAMING-app/",
-  "notesAr": "تحديث جديد: إشعار فوري عند صدور تحديث، حماية قوية ضد إثباتات الدفع المزيفة والمكررة، وتقييمات العملاء.",
-  "notesEn": "New update: instant release alerts, strong protection against fake or reused payment proofs, and customer reviews.",
-  "publishedAt": "2026-12-22T20:30:00.000Z"
+  "notesAr": "تحديث إصلاحي: إعادة ربط التطبيق بالخادم الجديد واستعادة المتجر — حدّث الآن ليعمل التطبيق بشكل طبيعي مع كل مزايا 1.3.0.",
+  "notesEn": "Maintenance update: reconnects the app to the refreshed backend and restores the store — update now to keep using the app with all 1.3.0 features.",
+  "publishedAt": "2026-12-22T21:25:00.000Z"
 }
