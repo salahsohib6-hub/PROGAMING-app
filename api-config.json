@@ -1,5 +1,7 @@
 {
   "apiUrl": "https://solved-clip-zen-bid.trycloudflare.com",
-  "backupApiUrls": [],
-  "updatedAt": "2026-12-22T22:12:50.000Z"
+  "backupApiUrls": [
+    "https://newspaper-grocery-cow-blast.trycloudflare.com"
+  ],
+  "updatedAt": "2026-12-22T22:13:03.000Z"
 }
