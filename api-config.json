@@ -1,5 +1,7 @@
 {
   "apiUrl": "https://homeless-dependent-puerto-differential.trycloudflare.com",
-  "backupApiUrls": [],
-  "updatedAt": "2026-12-23T16:24:11.000Z"
+  "backupApiUrls": [
+    "https://county-hopefully-tray-demanding.trycloudflare.com"
+  ],
+  "updatedAt": "2026-12-23T16:24:49.000Z"
 }
