@@ -1,7 +1,5 @@
 {
   "apiUrl": "https://proceeds-cached-currently-pitch.trycloudflare.com",
-  "backupApiUrls": [
-    "https://newspaper-grocery-cow-blast.trycloudflare.com"
-  ],
-  "updatedAt": "2026-12-23T09:48:12.000Z"
+  "backupApiUrls": [],
+  "updatedAt": "2026-12-23T14:33:49.000Z"
 }
