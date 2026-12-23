@@ -1,7 +1,5 @@
 {
   "apiUrl": "https://proceeds-cached-currently-pitch.trycloudflare.com",
-  "backupApiUrls": [
-    "https://balance-trading-russell-stand.trycloudflare.com"
-  ],
-  "updatedAt": "2026-12-23T14:38:53.000Z"
+  "backupApiUrls": [],
+  "updatedAt": "2026-12-23T14:40:05.000Z"
 }
