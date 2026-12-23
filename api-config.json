@@ -1,7 +1,5 @@
 {
   "apiUrl": "https://merit-andrew-arms-pretty.trycloudflare.com",
-  "backupApiUrls": [
-    "https://announces-pairs-qualification-scene.trycloudflare.com"
-  ],
-  "updatedAt": "2026-12-23T16:46:35.000Z"
+  "backupApiUrls": [],
+  "updatedAt": "2026-12-23T16:46:59.000Z"
 }
