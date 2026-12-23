@@ -1,7 +1,7 @@
 {
-  "apiUrl": "",
+  "apiUrl": "https://signal-themselves-point-armor.trycloudflare.com",
   "backupApiUrls": [
     "https://sheep-magnetic-published-cheapest.trycloudflare.com"
   ],
-  "updatedAt": "2026-12-23T16:44:16.000Z"
+  "updatedAt": "2026-12-23T16:45:10.000Z"
 }
