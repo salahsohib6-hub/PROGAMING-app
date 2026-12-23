@@ -1,5 +1,7 @@
 {
   "apiUrl": "https://lighting-nursery-nevada-cultures.trycloudflare.com",
-  "backupApiUrls": [],
-  "updatedAt": "2026-12-23T15:25:48.000Z"
+  "backupApiUrls": [
+    "https://mic-worcester-carey-coal.trycloudflare.com"
+  ],
+  "updatedAt": "2026-12-23T15:26:28.000Z"
 }
