@@ -1,5 +1,7 @@
 {
   "apiUrl": "https://displaying-toys-amended-lcd.trycloudflare.com",
-  "backupApiUrls": [],
-  "updatedAt": "2026-12-23T15:37:33.000Z"
+  "backupApiUrls": [
+    "https://cellular-belongs-elvis-other.trycloudflare.com"
+  ],
+  "updatedAt": "2026-12-23T15:38:07.000Z"
 }
