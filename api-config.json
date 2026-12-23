@@ -1,5 +1,7 @@
 {
   "apiUrl": "https://posted-inn-were-philadelphia.trycloudflare.com",
-  "backupApiUrls": [],
-  "updatedAt": "2026-12-23T15:20:25.000Z"
+  "backupApiUrls": [
+    "https://outline-msie-cape-gsm.trycloudflare.com"
+  ],
+  "updatedAt": "2026-12-23T15:21:34.000Z"
 }
