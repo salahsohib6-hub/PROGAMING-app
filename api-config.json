@@ -1,5 +1,7 @@
 {
-  "apiUrl": "https://xbvvsyplvr75imfsneczgg7dz4.srv.us",
-  "backupApiUrls": [],
-  "updatedAt": "2026-12-23T18:13:40.000Z"
+  "apiUrl": "https://qxcwsfvjfwwmcffug4awejxcaq.srv.us",
+  "backupApiUrls": [
+    "https://xbvvsyplvr75imfsneczgg7dz4.srv.us"
+  ],
+  "updatedAt": "2026-12-23T18:14:14.000Z"
 }
