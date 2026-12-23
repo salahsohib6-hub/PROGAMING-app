@@ -1,7 +1,5 @@
 {
   "apiUrl": "https://proceeds-cached-currently-pitch.trycloudflare.com",
-  "backupApiUrls": [
-    "https://infrastructure-inventory-guarantees-comes.trycloudflare.com"
-  ],
-  "updatedAt": "2026-12-23T14:54:39.000Z"
+  "backupApiUrls": [],
+  "updatedAt": "2026-12-23T14:56:01.000Z"
 }
