@@ -1,5 +1,7 @@
 {
-  "apiUrl": "",
-  "backupApiUrls": [],
-  "updatedAt": "2026-12-23T16:38:27.000Z"
+  "apiUrl": "https://arrange-postage-adrian-spell.trycloudflare.com",
+  "backupApiUrls": [
+    "https://root-excited-minus-comprehensive.trycloudflare.com"
+  ],
+  "updatedAt": "2026-12-23T16:38:39.000Z"
 }
