@@ -1,5 +1,7 @@
 {
   "apiUrl": "https://awarded-collector-bird-catalyst.trycloudflare.com",
-  "backupApiUrls": [],
-  "updatedAt": "2026-12-23T16:42:28.000Z"
+  "backupApiUrls": [
+    "https://api.trycloudflare.com"
+  ],
+  "updatedAt": "2026-12-23T16:42:54.000Z"
 }
