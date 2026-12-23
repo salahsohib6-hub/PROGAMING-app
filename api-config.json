@@ -1,7 +1,5 @@
 {
-  "apiUrl": "https://b50846a24bb94717-156-38-40-165.serveousercontent.com",
-  "backupApiUrls": [
-    "https://7620b56b09c3bc77-156-38-42-18.serveousercontent.com"
-  ],
-  "updatedAt": "2026-12-23T17:41:16.000Z"
+  "apiUrl": "https://7620b56b09c3bc77-156-38-42-18.serveousercontent.com",
+  "backupApiUrls": [],
+  "updatedAt": "2026-12-23T17:49:42.000Z"
 }
