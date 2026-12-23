@@ -1,7 +1,5 @@
 {
   "apiUrl": "https://task-plates-controversial-dice.trycloudflare.com",
-  "backupApiUrls": [
-    "https://seeing-registration-bridal-complicated.trycloudflare.com"
-  ],
-  "updatedAt": "2026-12-23T17:02:56.000Z"
+  "backupApiUrls": [],
+  "updatedAt": "2026-12-23T17:04:05.000Z"
 }
