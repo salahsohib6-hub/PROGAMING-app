@@ -1,7 +1,5 @@
 {
   "apiUrl": "https://figured-show-spirit-began.trycloudflare.com",
-  "backupApiUrls": [
-    "https://caps-pepper-cholesterol-chapel.trycloudflare.com"
-  ],
-  "updatedAt": "2026-12-23T15:36:15.000Z"
+  "backupApiUrls": [],
+  "updatedAt": "2026-12-23T15:37:00.000Z"
 }
