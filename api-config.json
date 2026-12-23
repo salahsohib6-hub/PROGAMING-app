@@ -1,7 +1,5 @@
 {
   "apiUrl": "https://proceeds-cached-currently-pitch.trycloudflare.com",
-  "backupApiUrls": [
-    "https://financial-parenting-bugs-catering.trycloudflare.com"
-  ],
-  "updatedAt": "2026-12-23T15:12:47.000Z"
+  "backupApiUrls": [],
+  "updatedAt": "2026-12-23T15:14:09.000Z"
 }
