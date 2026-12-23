@@ -1,9 +1,9 @@
 {
-  "version": "1.3.3",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/salahsohib6-hub/PROGAMING-app/releases/download/v1.3.3/PROGAMING.apk",
+  "version": "1.3.4",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/salahsohib6-hub/PROGAMING-app/releases/download/v1.3.4/PROGAMING.apk",
   "pageUrl": "https://salahsohib6-hub.github.io/PROGAMING-app/",
-  "notesAr": "تحديث 1.3.3: تصميم جديد لبطاقات المنتجات والألعاب على شكل كروت أنيقة، تسجيل دخول Google للويب والتطبيق، خادم احتياطي تلقائي، وتحديث صفحة التحميل. حدّث الآن.",
-  "notesEn": "v1.3.3: redesigned card-style product and game cards, Google Sign-In for web and app, automatic backup API endpoint, and refreshed download page. Update now.",
-  "publishedAt": "2026-12-23T09:43:30.000Z"
+  "notesAr": "تحديث 1.3.4: انتقال تلقائي للخادم الاحتياطي عند أخطاء البوابة/Cloudflare المؤقتة (502/503/504 و520–527 و530) + تصميم بطاقات المنتجات والألعاب وتسجيل دخول Google من 1.3.3. حدّث الآن.",
+  "notesEn": "v1.3.4: automatic failover to the backup API endpoint on temporary gateway/Cloudflare errors (502/503/504 and 520–527, 530) + the card-style storefront and Google Sign-In from 1.3.3. Update now.",
+  "publishedAt": "2026-12-23T10:11:43.000Z"
 }
