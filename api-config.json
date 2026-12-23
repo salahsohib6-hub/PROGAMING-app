@@ -1,7 +1,5 @@
 {
   "apiUrl": "https://proceeds-cached-currently-pitch.trycloudflare.com",
-  "backupApiUrls": [
-    "https://loan-bind-photographs-sunset.trycloudflare.com"
-  ],
-  "updatedAt": "2026-12-23T14:57:04.000Z"
+  "backupApiUrls": [],
+  "updatedAt": "2026-12-23T14:58:27.000Z"
 }
