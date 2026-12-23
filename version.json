@@ -1,9 +1,9 @@
 {
-  "version": "1.3.2",
-  "versionCode": 6,
-  "apkUrl": "https://github.com/salahsohib6-hub/PROGAMING-app/releases/download/v1.3.2/PROGAMING.apk",
+  "version": "1.3.3",
+  "versionCode": 7,
+  "apkUrl": "https://github.com/salahsohib6-hub/PROGAMING-app/releases/download/v1.3.3/PROGAMING.apk",
   "pageUrl": "https://salahsohib6-hub.github.io/PROGAMING-app/",
-  "notesAr": "تحديث الاتصال الذكي: التطبيق يقرأ رابط الخادم تلقائياً من ملف الإعداد، فإذا تغيّر رابط الخادم مستقبلاً ينتقل إليه دون إعادة تثبيت. حدّث الآن.",
-  "notesEn": "Smart connection update: the app now reads its backend URL from a remote config file and switches automatically if the server URL changes — no reinstall needed. Update now.",
-  "publishedAt": "2026-12-22T21:45:00.000Z"
+  "notesAr": "تحديث 1.3.3: تصميم جديد لبطاقات المنتجات والألعاب على شكل كروت أنيقة، تسجيل دخول Google للويب والتطبيق، خادم احتياطي تلقائي، وتحديث صفحة التحميل. حدّث الآن.",
+  "notesEn": "v1.3.3: redesigned card-style product and game cards, Google Sign-In for web and app, automatic backup API endpoint, and refreshed download page. Update now.",
+  "publishedAt": "2026-12-23T09:43:30.000Z"
 }
