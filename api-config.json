@@ -1,5 +1,7 @@
 {
   "apiUrl": "https://objective-hrs-color-difference.trycloudflare.com",
-  "backupApiUrls": [],
-  "updatedAt": "2026-12-23T16:18:49.000Z"
+  "backupApiUrls": [
+    "https://coins-include-regarding-extra.trycloudflare.com"
+  ],
+  "updatedAt": "2026-12-23T16:19:25.000Z"
 }
