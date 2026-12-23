@@ -1,7 +1,5 @@
 {
   "apiUrl": "https://proceeds-cached-currently-pitch.trycloudflare.com",
-  "backupApiUrls": [
-    "https://avatar-threaded-integrated-highlight.trycloudflare.com"
-  ],
-  "updatedAt": "2026-12-23T15:05:50.000Z"
+  "backupApiUrls": [],
+  "updatedAt": "2026-12-23T15:07:10.000Z"
 }
