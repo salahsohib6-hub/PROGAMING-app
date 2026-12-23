@@ -1,5 +1,7 @@
 {
   "apiUrl": "https://proceeds-cached-currently-pitch.trycloudflare.com",
-  "backupApiUrls": [],
-  "updatedAt": "2026-12-23T15:14:09.000Z"
+  "backupApiUrls": [
+    "https://metabolism-sin-optional-pat.trycloudflare.com"
+  ],
+  "updatedAt": "2026-12-23T15:16:48.000Z"
 }
