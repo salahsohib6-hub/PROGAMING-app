@@ -1,7 +1,5 @@
 {
   "apiUrl": "https://detector-vice-canal-bloomberg.trycloudflare.com",
-  "backupApiUrls": [
-    "https://northern-jennifer-taught-raid.trycloudflare.com"
-  ],
-  "updatedAt": "2026-12-23T15:51:20.000Z"
+  "backupApiUrls": [],
+  "updatedAt": "2026-12-23T15:52:09.000Z"
 }
