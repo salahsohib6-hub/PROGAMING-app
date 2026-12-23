@@ -1,5 +1,7 @@
 {
   "apiUrl": "https://proceeds-cached-currently-pitch.trycloudflare.com",
-  "backupApiUrls": [],
-  "updatedAt": "2026-12-23T15:07:10.000Z"
+  "backupApiUrls": [
+    "https://components-wearing-paris-consoles.trycloudflare.com"
+  ],
+  "updatedAt": "2026-12-23T15:10:40.000Z"
 }
