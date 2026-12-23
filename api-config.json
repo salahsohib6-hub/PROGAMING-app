@@ -1,7 +1,5 @@
 {
   "apiUrl": "https://sensor-salaries-assisted-concern.trycloudflare.com",
-  "backupApiUrls": [
-    "https://significantly-pets-operation-frontier.trycloudflare.com"
-  ],
-  "updatedAt": "2026-12-23T16:36:40.000Z"
+  "backupApiUrls": [],
+  "updatedAt": "2026-12-23T16:37:33.000Z"
 }
