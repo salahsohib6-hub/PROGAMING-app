@@ -1,7 +1,7 @@
 {
-  "apiUrl": "https://api.trycloudflare.com",
+  "apiUrl": "",
   "backupApiUrls": [
     "https://outline-msie-cape-gsm.trycloudflare.com"
   ],
-  "updatedAt": "2026-12-23T15:22:38.000Z"
+  "updatedAt": "2026-12-23T15:23:25.000Z"
 }
