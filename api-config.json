@@ -1,7 +1,5 @@
 {
   "apiUrl": "https://favorite-subject-additional-term.trycloudflare.com",
-  "backupApiUrls": [
-    "https://small-orbit-corrected-officer.trycloudflare.com"
-  ],
-  "updatedAt": "2026-12-23T16:17:09.000Z"
+  "backupApiUrls": [],
+  "updatedAt": "2026-12-23T16:18:13.000Z"
 }
