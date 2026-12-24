@@ -1,9 +1,10 @@
 {
-  "version": "1.3.6",
-  "versionCode": 10,
-  "apkUrl": "https://github.com/salahsohib6-hub/PROGAMING-app/releases/download/v1.3.6/PROGAMING.apk",
+  "version": "1.3.7",
+  "versionCode": 11,
+  "apkUrl": "https://github.com/salahsohib6-hub/PROGAMING-app/releases/download/v1.3.7/PROGAMING.apk",
   "pageUrl": "https://salahsohib6-hub.github.io/PROGAMING-app/",
-  "notesAr": "تحديث 1.3.6: تصميم 3D احترافي وخلفية ثلاثية الأبعاد جديدة + الكروت بدون ID وببجي وفري فاير بالـ ID + المدار وليبيانا يطلب صورة للكرت (رقم العملية اختياري). حدّث الآن.",
-  "notesEn": "v1.3.6: New 3D professional UI & animated 3D background + digital cards require no Player ID (direct games like PUBG & Free Fire keep ID) + Almadar/Libyana require card photo (reference optional). Update now.",
-  "publishedAt": "2026-12-24T18:20:00.000Z"
+  "notesAr": "تحديث 1.3.7: خلفية 3D أسطورية خارج التطبيق وداخله (أيقونة جديدة + شاشة بداية 3D + خلفية افتتاحية للويب + مشهد 3D محسّن)، إزالة تبويب الأقسام، وتصميم كروت المنتجات والألعاب بشكلها الأصلي الكامل بدون إمالة. حدّث الآن.",
+  "notesEn": "v1.3.7: Legendary 3D look outside & inside the app (new launcher icon, 3D splash screen, web boot splash, upgraded 3D scene), Categories tab removed, and product/game cards redesigned upright with full original-shaped artwork. Update now.",
+  "publishedAt": "2026-12-24T21:30:00.000Z",
+  "sha256": "66d9abb6fab82b57b0bb8ce76940a1fb15b0c6cf65ef0c9040806f8da371df83"
 }
